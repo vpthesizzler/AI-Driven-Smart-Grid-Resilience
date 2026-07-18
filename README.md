@@ -90,11 +90,13 @@ The final prediction probability is obtained through ensemble averaging.
 
 # Federated Learning Simulation
 
-A federated learning simulation is implemented using a five-client distributed training approach.
+A federated learning simulation is implemented by partitioning the dataset into five distributed subsets representing simulated clients.
 
-The dataset is partitioned into multiple clients, where each client independently trains local models.
+Each client independently trains local Random Forest and XGBoost models using its allocated data partition.
 
-The objective is to evaluate whether distributed learning can achieve comparable performance while avoiding centralised data sharing.
+The predictions from all simulated clients are aggregated to evaluate distributed learning performance against the centralised model.
+
+This simulation demonstrates the potential of privacy-preserving distributed intelligence for smart grid resilience applications without requiring raw operational data exchange.
 
 ---
 
@@ -148,6 +150,49 @@ This work demonstrates a privacy-preserving AI approach for smart grid resilienc
 The framework supports future intelligent energy systems requiring secure and adaptive decision-making.
 
 ---
+
+# Experimental Results
+
+## Centralised vs Federated Performance
+
+The framework compares centralised machine learning with federated learning simulation using accuracy, F1-score and ROC-AUC metrics.
+
+![Performance Comparison](results/performance_comparison.png)
+
+
+## Scenario-Based Resilience Evaluation
+
+The digital twin simulation evaluates model performance under different grid disturbance scenarios.
+
+![Scenario F1 Score](results/scenario_f1.png)
+
+
+## ROC Curve Analysis
+
+ROC curves demonstrate classification performance under centralised and federated learning configurations.
+
+![ROC Curves](results/roc_curves.png)
+
+
+## Confusion Matrix Analysis
+
+### Centralised Model
+
+![Centralised Confusion Matrix](results/cm_centralized.png)
+
+
+### Federated Model
+
+![Federated Confusion Matrix](results/cm_federated.png)
+
+
+## Grid Operational Variables
+
+Example visualisation of load, renewable generation and electricity price behaviour.
+
+![Grid Variables](results/timeseries_sample.png)
+
+
 
 # Author
 
