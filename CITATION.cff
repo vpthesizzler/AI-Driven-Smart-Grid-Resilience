@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "AI-Driven Smart Grid Resilience Using Federated Learning and Digital Twin Simulation"
+message: "If you use this repository, please cite this work."
+type: software
+
+authors:
+- family-names: "Patil"
+given-names: "Vrushabh"
+
+repository-code: "https://github.com/vpthesizzler/AI-Smart-Grid-Resilience-Federated-Learning"
+
+keywords:
+- Artificial Intelligence
+- Smart Grid
+- Federated Learning
+- Digital Twin
+- Renewable Energy
+- Machine Learning
